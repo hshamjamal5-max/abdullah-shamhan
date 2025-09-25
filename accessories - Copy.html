@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessories Section</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="1755866020564.jpg">
+
+    <script defer>
+        document.addEventListener("DOMContentLoaded", () => {
+            const hamburger = document.getElementById("hamburger");
+            const navLinks = document.getElementById("nav-links");
+
+            hamburger.addEventListener("click", () => {
+                navLinks.classList.toggle("active");
+                hamburger.classList.toggle("open");
+
+               
+                hamburger.children[0].classList.toggle("rotate1");
+                hamburger.children[1].classList.toggle("fade");
+                hamburger.children[2].classList.toggle("rotate2");
+            });
+        });
+    </script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">SHAMHAN Store</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="Clothing.html">Clothing</a>
+            <a href="Men.html">Men</a>
+            <a href="Women.html">Women</a>
+            <a href="kids_clothes.html">Kids</a>
+            <a href="Accessories.html">Accessories</a>
+        </div>
+
+        
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+</nav>
+
+
+<center>
+    <img src="1755866020564.jpg" width="200"><br>
+    <h1>Accessories Section</h1>
+    <p>Complete your look with our stylish accessories!</p>
+
+    <h2>Watches</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="1758136338311.jpg" width="150"><br>
+                <h3>Men's Watch</h3>
+                <p>Price <strong>120 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="unnamed.png" width="150"><br>
+                <h3>Women's Watch</h3>
+                <p>Price <strong>140 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2>Sunglasses</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="unnamed-1.png" width="150"><br>
+                <h3>Classic Sunglasses</h3>
+                <p>Price <strong>85 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="unnamed (1).png" width="150"><br>
+                <h3>Modern Sunglasses</h3>
+                <p>Price <strong>95 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2>Jewelry</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="unnamed (2).png" width="150"><br>
+                <h3>Necklace</h3>
+                <p>Price <strong>200 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="1758138394988.jpg" width="150"><br>
+                <h3>Earrings</h3>
+                <p>Price <strong>150 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <p><a href="Clothing.html">Back to Home</a></p>
+
+    <hr>
+    <p>2025 SHAMHAN Store. All rights reserved.</p>
+</center>
+
+</body>
+</html>
